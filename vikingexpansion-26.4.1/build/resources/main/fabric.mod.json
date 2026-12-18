@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "vikingmod",
+  "version": "1.0.0",
+  "name": "Viking Helm",
+  "description": "Adds a horned Viking helm.",
+  "authors": [
+    "Lincoln Frick"
+  ],
+  "license": "MIT",
+  "icon": "assets/vikingmod/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.vikingmod.VikingMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "vikingmod:viking"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "vikingmod:viking"
+      }
+    ]
+  }
+}
