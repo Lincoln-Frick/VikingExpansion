@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "vikingexpansion",
+	"version": "${version}",
+	"name": "VikingExpansion",
+	"description": "This mod implements items from Viking culture as well as modifications to existing items to make them more useful",
+	"authors": [
+		"Lincoln Frick"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/vikingexpansion/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"lf.vikingexpansion.VikingExpansion"
+		],
+		"client": [
+			"lf.vikingexpansion.client.VikingExpansionClient"
+		],
+		"fabric-datagen": [
+			"lf.vikingexpansion.client.VikingExpansionDataGenerator"
+		]
+	},
+	"mixins": [
+		"vikingexpansion.mixins.json",
+		{
+			"config": "vikingexpansion.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
