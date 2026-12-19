@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "vikingmod:white_viking_shield",
+    "vikingmod:orange_viking_shield",
+    "vikingmod:magenta_viking_shield",
+    "vikingmod:light_blue_viking_shield",
+    "vikingmod:yellow_viking_shield",
+    "vikingmod:lime_viking_shield",
+    "vikingmod:pink_viking_shield",
+    "vikingmod:gray_viking_shield",
+    "vikingmod:light_gray_viking_shield",
+    "vikingmod:cyan_viking_shield",
+    "vikingmod:purple_viking_shield",
+    "vikingmod:blue_viking_shield",
+    "vikingmod:brown_viking_shield",
+    "vikingmod:green_viking_shield",
+    "vikingmod:red_viking_shield",
+    "vikingmod:black_viking_shield"
+  ]
+}
