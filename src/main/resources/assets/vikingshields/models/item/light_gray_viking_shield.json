@@ -1,0 +1,6 @@
+{
+  "parent": "vikingshields:item/viking_shield_template",
+  "textures": {
+    "front": "vikingshields:item/viking_shield/front_light_gray"
+  }
+}

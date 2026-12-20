@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "vikingshields",
+  "version": "${version}",
+  "name": "Viking Shields",
+  "description": "16 round Viking shields, one Nordic design per dye color. Double vanilla shield durability.",
+  "authors": [
+    "Lincoln Frick"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.vikingshields.VikingShields"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "vikingmod": "*"
+  }
+}
