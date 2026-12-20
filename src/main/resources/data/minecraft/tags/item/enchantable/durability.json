@@ -1,21 +1,21 @@
 {
   "replace": false,
   "values": [
-    "vikingshields:white_viking_shield",
-    "vikingshields:orange_viking_shield",
-    "vikingshields:magenta_viking_shield",
-    "vikingshields:light_blue_viking_shield",
-    "vikingshields:yellow_viking_shield",
-    "vikingshields:lime_viking_shield",
-    "vikingshields:pink_viking_shield",
-    "vikingshields:gray_viking_shield",
-    "vikingshields:light_gray_viking_shield",
-    "vikingshields:cyan_viking_shield",
-    "vikingshields:purple_viking_shield",
-    "vikingshields:blue_viking_shield",
-    "vikingshields:brown_viking_shield",
-    "vikingshields:green_viking_shield",
-    "vikingshields:red_viking_shield",
-    "vikingshields:black_viking_shield"
+    "vikingmod:white_viking_shield",
+    "vikingmod:orange_viking_shield",
+    "vikingmod:magenta_viking_shield",
+    "vikingmod:light_blue_viking_shield",
+    "vikingmod:yellow_viking_shield",
+    "vikingmod:lime_viking_shield",
+    "vikingmod:pink_viking_shield",
+    "vikingmod:gray_viking_shield",
+    "vikingmod:light_gray_viking_shield",
+    "vikingmod:cyan_viking_shield",
+    "vikingmod:purple_viking_shield",
+    "vikingmod:blue_viking_shield",
+    "vikingmod:brown_viking_shield",
+    "vikingmod:green_viking_shield",
+    "vikingmod:red_viking_shield",
+    "vikingmod:black_viking_shield"
   ]
 }

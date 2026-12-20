@@ -1,17 +1,18 @@
 {
   "schemaVersion": 1,
-  "id": "vikingshields",
+  "id": "vikingmod",
   "version": "${version}",
-  "name": "Viking Shields",
-  "description": "16 round Viking shields, one Nordic design per dye color. Double vanilla shield durability.",
+  "name": "Viking Expansion",
+  "description": "Viking Age gear for Minecraft: a horned Viking helm and 16 round Viking shields with Nordic designs.",
   "authors": [
     "Lincoln Frick"
   ],
   "license": "MIT",
+  "icon": "assets/vikingmod/icon.png",
   "environment": "*",
   "entrypoints": {
     "main": [
-      "com.example.vikingshields.VikingShields"
+      "com.example.vikingexpansion.VikingExpansion"
     ]
   },
   "depends": {
@@ -20,7 +21,7 @@
     "java": ">=25",
     "fabric-api": "*"
   },
-  "suggests": {
-    "vikingmod": "*"
+  "breaks": {
+    "vikingshields": "*"
   }
 }
