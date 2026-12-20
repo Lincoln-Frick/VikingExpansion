@@ -1,6 +1,0 @@
-{
-  "parent": "vikingmod:item/viking_shield_blocking_template",
-  "textures": {
-    "front": "vikingmod:item/viking_shield/front_light_blue"
-  }
-}
