@@ -1,12 +1,26 @@
-# VikingExpansion
-This repo contains the packages for my own implementation of Viking items into Minecraft, as well as modifications to existing items. 
+# Viking Expansion (Fabric, MC 26.4)
 
-# Fabric Mod Loader
-This mod was developed for the fabric mod loader and requires the fabricAPI
+One mod, one jar: Viking helm + 16 Viking shields. Mod ID: `vikingmod`.
 
-# How to Install 
-From the Minecraft launcher, navigate to the installations tab
-On your installed fabric launcher click on the file explorer icon
-From there navigate to the mods folder (You will need the fabricAPI in the mods folder as well)
-Copy the VikingExpansion.jar file into the mods folder 
-Then launch your game! 
+## Layout
+```
+src/main/java/com/example/vikingexpansion/
+  VikingExpansion.java        master entrypoint (calls every feature)
+  armor/  ModArmor.java, VikingArmorMaterial.java
+  shield/ ModShields.java
+src/main/resources/
+  fabric.mod.json
+  assets/vikingmod/   models, textures, items, lang (one en_us.json)
+  data/vikingmod/     recipes, tags
+```
+
+## Setup
+1. Set `fabric_api_version` in `gradle.properties` if needed.
+2. Run `./gradlew clean runClient`.
+3. Jar: `build/libs/viking-expansion-1.0.0+26.4.jar` (or `./gradlew installMod`).
+
+Remove the old `viking-shields` jar from your mods folder: this mod replaces it.
+
+## Adding a feature
+Create a package (e.g. `weapon/ModWeapons.java` with `initialize()`), call it in
+`VikingExpansion.onInitialize()`, and put assets under `assets/vikingmod/`.
